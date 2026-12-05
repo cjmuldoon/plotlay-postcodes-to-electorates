@@ -1,0 +1,361 @@
+{
+ "route": "mesh blocks",
+ "to": "au-ced-2021",
+ "boundaries": "2021 boundaries: 2022 election, 2021 Census",
+ "method": "Apportioned to federal electorates by residential mesh blocks (people and residents: they live in dwellings), from 2021 ABS mesh blocks; ladder L3, L4, stopping at the first that answers. Levels L3 are facts (the area lies wholly within one federal electorate); the others are estimates.",
+ "weight": "residential",
+ "mode": "apportion",
+ "ladder": [
+  "L3",
+  "L4"
+ ],
+ "columns": {
+  "suburb": null,
+  "postcode": "postcode",
+  "state": null,
+  "country": null
+ },
+ "values": [
+  "rented_homes"
+ ],
+ "levels": [
+  {
+   "level": "L3",
+   "label": "Postcode wholly within one area",
+   "records": 2059,
+   "rented_homes": 1709601
+  },
+  {
+   "level": "L4",
+   "label": "Postcode spans areas: the dominant one (indicative)",
+   "records": 582,
+   "rented_homes": 1132748
+  },
+  {
+   "level": "L5",
+   "label": "No usable geography: excluded and reported",
+   "records": 2,
+   "rented_homes": 0
+  }
+ ],
+ "reconciliation": [
+  {
+   "column": "rented_homes",
+   "total": 2842349,
+   "allocated": 2842349,
+   "unallocated": 0,
+   "outside": 0,
+   "difference": 0,
+   "in_targets": 2842348.96
+  }
+ ],
+ "tables": {
+  "targets": {
+   "id": "tb_mxa7pjqd7ww71",
+   "name": "Rented homes by electorate by federal electorate (2021 boundaries)"
+  },
+  "records": {
+   "id": "tb_mxa7pjqx8ae0c",
+   "name": "Rented homes by electorate aligned"
+  },
+  "exceptions": {
+   "id": "tb_mxa7pjrara029",
+   "name": "Rented homes by electorate exceptions"
+  }
+ },
+ "targets": [
+  {
+   "code": "142",
+   "name": "Sydney",
+   "records": 13.336,
+   "rented_homes": 58331.43,
+   "share_by_fact": 0.6955,
+   "confidence": "Medium"
+  },
+  {
+   "code": "233",
+   "name": "Melbourne",
+   "records": 13.027,
+   "rented_homes": 56677.93,
+   "share_by_fact": 0.8927,
+   "confidence": "High"
+  },
+  {
+   "code": "304",
+   "name": "Brisbane",
+   "records": 11.446,
+   "rented_homes": 42141.22,
+   "share_by_fact": 0.8056,
+   "confidence": "High"
+  },
+  {
+   "code": "229",
+   "name": "Macnamara",
+   "records": 10.466,
+   "rented_homes": 41884.73,
+   "share_by_fact": 0.7912,
+   "confidence": "Medium"
+  },
+  {
+   "code": "122",
+   "name": "Kingsford Smith",
+   "records": 8.309,
+   "rented_homes": 33755.86,
+   "share_by_fact": 0.7894,
+   "confidence": "Medium"
+  },
+  {
+   "code": "135",
+   "name": "Parramatta",
+   "records": 7.27,
+   "rented_homes": 33605.12,
+   "share_by_fact": 0.3169,
+   "confidence": "Low"
+  },
+  {
+   "code": "313",
+   "name": "Griffith",
+   "records": 8.468,
+   "rented_homes": 33533.34,
+   "share_by_fact": 0.7358,
+   "confidence": "Medium"
+  },
+  {
+   "code": "137",
+   "name": "Reid",
+   "records": 10.235,
+   "rented_homes": 33369.38,
+   "share_by_fact": 0.8047,
+   "confidence": "High"
+  },
+  {
+   "code": "401",
+   "name": "Adelaide",
+   "records": 17.307,
+   "rented_homes": 31939.48,
+   "share_by_fact": 0.6498,
+   "confidence": "Medium"
+  },
+  {
+   "code": "513",
+   "name": "Perth",
+   "records": 13.446,
+   "rented_homes": 31305.87,
+   "share_by_fact": 0.7873,
+   "confidence": "Medium"
+  },
+  {
+   "code": "132",
+   "name": "North Sydney",
+   "records": 10.644,
+   "rented_homes": 28890.45,
+   "share_by_fact": 0.7781,
+   "confidence": "Medium",
+   "boundary_note": "Abolished at the 2024 boundaries"
+  },
+  {
+   "code": "514",
+   "name": "Swan",
+   "records": 11.54,
+   "rented_homes": 28622.07,
+   "share_by_fact": 0.8829,
+   "confidence": "High"
+  },
+  {
+   "code": "103",
+   "name": "Bennelong",
+   "records": 7.285,
+   "rented_homes": 28539.91,
+   "share_by_fact": 0.8366,
+   "confidence": "High"
+  },
+  {
+   "code": "145",
+   "name": "Wentworth",
+   "records": 10.793,
+   "rented_homes": 27876.69,
+   "share_by_fact": 0.7026,
+   "confidence": "Medium"
+  },
+  {
+   "code": "220",
+   "name": "Higgins",
+   "records": 7.953,
+   "rented_homes": 27200.57,
+   "share_by_fact": 0.1764,
+   "confidence": "Low",
+   "boundary_note": "Abolished at the 2024 boundaries"
+  },
+  {
+   "code": "117",
+   "name": "Grayndler",
+   "records": 11.48,
+   "rented_homes": 26959.78,
+   "share_by_fact": 0.341,
+   "confidence": "Low"
+  },
+  {
+   "code": "323",
+   "name": "Moncrieff",
+   "records": 4.026,
+   "rented_homes": 26571.37,
+   "share_by_fact": 0.1925,
+   "confidence": "Low"
+  },
+  {
+   "code": "506",
+   "name": "Durack",
+   "records": 100.385,
+   "rented_homes": 25254.88,
+   "share_by_fact": 0.9867,
+   "confidence": "High"
+  },
+  {
+   "code": "308",
+   "name": "Fadden",
+   "records": 4.84,
+   "rented_homes": 24988.92,
+   "share_by_fact": 0.3199,
+   "confidence": "Low"
+  },
+  {
+   "code": "318",
+   "name": "Leichhardt",
+   "records": 11.827,
+   "rented_homes": 24522.75,
+   "share_by_fact": 0.3962,
+   "confidence": "Low"
+  },
+  {
+   "code": "144",
+   "name": "Watson",
+   "records": 9.495,
+   "rented_homes": 24430.03,
+   "share_by_fact": 0.302,
+   "confidence": "Low"
+  },
+  {
+   "code": "239",
+   "name": "Wills",
+   "records": 6.562,
+   "rented_homes": 24145.23,
+   "share_by_fact": 0.685,
+   "confidence": "Medium"
+  },
+  {
+   "code": "102",
+   "name": "Barton",
+   "records": 7.669,
+   "rented_homes": 24098.3,
+   "share_by_fact": 0.5437,
+   "confidence": "Medium"
+  },
+  {
+   "code": "214",
+   "name": "Fraser",
+   "records": 6.792,
+   "rented_homes": 23969.14,
+   "share_by_fact": 0.4994,
+   "confidence": "Low"
+  },
+  {
+   "code": "326",
+   "name": "Petrie",
+   "records": 8.666,
+   "rented_homes": 23936.8,
+   "share_by_fact": 0.7438,
+   "confidence": "Medium"
+  },
+  {
+   "code": "131",
+   "name": "Newcastle",
+   "records": 17.436,
+   "rented_homes": 23647.23,
+   "share_by_fact": 0.7265,
+   "confidence": "Medium"
+  },
+  {
+   "code": "319",
+   "name": "Lilley",
+   "records": 8.783,
+   "rented_homes": 23412.52,
+   "share_by_fact": 0.2627,
+   "confidence": "Low"
+  },
+  {
+   "code": "208",
+   "name": "Cooper",
+   "records": 5.499,
+   "rented_homes": 23409.69,
+   "share_by_fact": 0.937,
+   "confidence": "High"
+  },
+  {
+   "code": "301",
+   "name": "Blair",
+   "records": 10.748,
+   "rented_homes": 23310.15,
+   "share_by_fact": 0.1879,
+   "confidence": "Low"
+  },
+  {
+   "code": "105",
+   "name": "Blaxland",
+   "records": 9.26,
+   "rented_homes": 23283.46,
+   "share_by_fact": 0.2071,
+   "confidence": "Low"
+  }
+ ],
+ "targets_total": 151,
+ "exceptions": [
+  {
+   "row": 2642,
+   "reason": "No usable suburb or postcode",
+   "suburb": null,
+   "postcode": "9494",
+   "state": null,
+   "value": 0
+  },
+  {
+   "row": 2643,
+   "reason": "No usable suburb or postcode",
+   "suburb": null,
+   "postcode": "9797",
+   "state": null,
+   "value": 0
+  }
+ ],
+ "exceptions_total": 2,
+ "currency": "The table is for 2021, before these boundaries (2021 boundaries: 2022 election, 2021 Census) were first used.",
+ "seat_changes": {
+  "since": "2018 boundaries: 2019 election",
+  "abolished": [
+   "Stirling (WA)"
+  ],
+  "created": [
+   "Hawke (VIC)",
+   "Outside Australia ()"
+  ]
+ },
+ "seat_changes_next": {
+  "at": "2024 boundaries: 2025 election (latest)",
+  "abolished": [
+   "Higgins (VIC)",
+   "North Sydney (NSW)"
+  ],
+  "created": [
+   "Bullwinkel (WA)"
+  ]
+ },
+ "link": {
+  "dataset": {
+   "id": "ds_mxa7pjs0rhpc1",
+   "name": "Rented homes by electorate by federal electorate (2021 boundaries)"
+  },
+  "matched": 151,
+  "coloured_by": "rented_homes"
+ },
+ "credit": "Based on ABS data: ASGS Edition 3 mesh block allocation files and 2021 Census Mesh Block Counts, Australian Bureau of Statistics, CC BY 4.0. Alignments computed by Plotlay.",
+ "note": "L1 and L3 are facts (the suburb or postcode lies wholly within one area); L2 and L4 are estimates from where the chosen mesh blocks lie. share_by_fact says how much of each target rests on facts."
+}

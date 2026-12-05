@@ -1,0 +1,26 @@
+{
+ "persons_winner|High": {
+  "n": 39,
+  "med": 3.21
+ },
+ "persons_winner|Medium": {
+  "n": 61,
+  "med": 3.65
+ },
+ "persons_winner|Low": {
+  "n": 51,
+  "med": 6.85
+ },
+ "residential_apportion|High": {
+  "n": 32,
+  "med": 0.68
+ },
+ "residential_apportion|Medium": {
+  "n": 72,
+  "med": 1.29
+ },
+ "residential_apportion|Low": {
+  "n": 47,
+  "med": 2.14
+ }
+}

@@ -1,0 +1,15 @@
+Postcode tables onto electorates, checked. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  Census: Australian Bureau of Statistics, 2021 Census of Population and Housing, General Community Profile by Postal Area and by Commonwealth Electoral Division (2021), CC BY 4.0. Boundaries and mesh blocks: ABS, ASGS Edition 3 Postal Areas, Mesh Blocks and Commonwealth Electoral Divisions (2021), CC BY 4.0; simplified and converted by Plotlay. Map: Plotlay’s Quiet base map, © OpenStreetMap contributors (ODbL), tiles Protomaps.
+  The derived tables are shared under the Creative Commons Attribution 4.0 International licence (LICENSE-DATA). Please keep the publishers' credits above and
+  add "tables by Plotlay (getplotlay.com)".
+
+VISUALS (visuals/)
+  Creative Commons Attribution 4.0 International. Keep this credit with them: "Plotlay (getplotlay.com)" and the data
+  credits above. Base maps: OpenStreetMap contributors (ODbL), tiles Protomaps.
+
+CODE (scripts/, common/)
+  MIT licence (LICENSE).
+
+This is independent work using open data, not endorsed by any of the publishers named above.
