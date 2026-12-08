@@ -1,20 +1,29 @@
 # Postcode tables onto electorates, checked
 
-Spending, members, complaints and survey answers often arrive by postcode, but decisions are made by electorate. Postcodes and seats do not line up. So we took a table where the right answer is known: the 2021 Census counts by postcode, which the ABS also publishes by federal electorate. We put the postcode table on the 2021 seats four ways and measured each seat against the ABS’s own figure. Drawn in [Plotlay](https://www.getplotlay.com). **Live version, with the video:** [getplotlay.com/showcase/postcodes-to-electorates](https://www.getplotlay.com/showcase/postcodes-to-electorates/)
+Spending, members, complaints and survey answers often arrive by postcode, but are wanted by electorate, Statistical Area or council. Those geographies group the land differently. So we took a table where the right answer is known: the 2021 Census counts by postcode, which the ABS also publishes by federal electorate. We put the postcode table on the 2021 seats four ways and measured each seat against the ABS’s own figure. Drawn in [Plotlay](https://www.getplotlay.com). **Live version, with the video:** [getplotlay.com/showcase/postcodes-to-electorates](https://www.getplotlay.com/showcase/postcodes-to-electorates/)
 
 ![Map of Australia’s 151 federal electorates (2021 boundaries) coloured by how close the estimate of rented homes for each seat, made from a postcode table shared out by homes, comes to the ABS’s own count: most seats pale, within 1% either way, a few darker purples and browns; panels show Sydney and Melbourne closer, where seats are small and the colours are more mixed.](visuals/apportion_16x9.jpg)
 
 A table by postcode put on the 151 federal electorates with Plotlay’s Align to electorates, then checked seat by seat against the ABS’s own Census counts. Shared out by homes, half the seats come within 1.3% of the ABS count for rented homes; given whole, 63 seats are off by 5% or more.
 
-## What the postcode table is, and what Plotlay does with it
+## Postcodes, Statistical Areas and electorates
 
-Organisations hold their numbers by postcode: customers, members, spending, complaints. MPs, funding and decisions work by electorate. A postcode can sit in two or three seats, so you can’t simply add up postcodes for each seat.
+Australian data is usually keyed to one of a handful of geographies, and each groups the land differently:
 
-The postcode table here is the 2021 Census counts for each of Australia’s 2,641 postcodes: people, homes, rented homes and more. We used it because the ABS also publishes the same counts by federal electorate, so the right answer for every seat is known.
+- **Postcodes.** The ABS’s postal areas, its approximation of Australia Post postcodes.
+- **Statistical Areas.** The ABS’s own areas: mesh blocks (most hold 30 to 60 homes), built up into SA1, SA2, SA3 and SA4.
+- **Electorates.** Federal and state seats, redrawn from time to time.
+- **Councils.** Local government areas.
 
-- A postcode wholly inside one seat goes to that seat as it is: 2,059 of them.
-- A postcode across a seat line is either given whole to the seat with most of it, or shared out between its seats by where its homes are: the other 582.
-- The seat figures that come out are set beside the ABS’s own count for each seat, to see how close they come.
+A dataset arrives keyed to one of these, and the answer is often wanted in another. One area can sit wholly inside another, or straddle two or three, so you can’t simply add one up into the other.
+
+**The building block.** The ABS builds its postal areas, Statistical Areas, council areas and electorates from the same mesh blocks. So Plotlay can see exactly how each postcode divides between seats, and where its homes are on each side.
+
+**Alignment.** A postcode wholly inside one seat gives its data to that seat as a fact: 2,059 of the 2,641 postcodes here. The share of a seat’s total resolved that way is its alignment rate (“share by fact”: 60% of rented homes here), and it sets the seat’s confidence, High, Medium or Low. The other 582 postcodes straddle seats; their data is allocated by the homes on each side (or given whole to the seat with most of them).
+
+**What the check measures.** The ABS publishes the same 2021 Census counts by postcode and by federal electorate, so the right answer is known. For each of the 151 seats and nine Census counts (1,359 figures), Plotlay’s re-allocated figure is compared with the ABS’s own count for that seat. The median difference, 1.35% shared out by homes, is the typical gap: the accuracy of the allocation, not the alignment rate. The two are linked: seats with more of their total aligned land closer (the median High seat within 0.68%, Low within 2.14%).
+
+**Beyond electorates.** The same mesh block evidence lets Plotlay align postcodes to councils, SA1s to postcodes, and SA2s and councils to seats. Electorates are the worked example because the ABS publishes the answer.
 
 [![Open in Plotlay](https://img.shields.io/badge/Open_in-Plotlay-1d4f91)](https://app.plotlay.io/?example=postcodes-to-electorates&as=client)
 
@@ -45,7 +54,7 @@ The CSVs load as they are into Power BI or pandas. The scripts run against a che
 
 - **A table with a known answer.** The ABS 2021 Census General Community Profile by postal area: people, occupied homes, rented homes, social housing, flats, the journey to work, working at home, degrees and unemployment, for 2,641 postcodes. The ABS publishes the same profile by Commonwealth Electoral Division (2021 boundaries), which is the answer to check against.
 - **Align to electorates.** Plotlay looks at each postcode through the 2021 ABS mesh blocks it covers. A postcode wholly within one seat is counted there as a fact (level L3). A postcode across a seat line (L4) is an estimate: either given whole to the seat with most of it, or shared out by its blocks.
-- **Four ways.** Given whole or shared out, and weighted by Census people or by residential mesh blocks (homes). The measure is Plotlay’s estimate for each seat, made from the postcode table, against the count the ABS publishes for that seat; the difference as a percentage of the ABS count.
+- **Four ways.** Given whole or shared out, and weighted by Census people or by residential mesh blocks (homes). Each seat’s figure is set against the ABS count for that seat; the difference is a percentage of the ABS count.
 
 ## Read it carefully
 
